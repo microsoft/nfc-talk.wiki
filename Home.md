@@ -2,9 +2,9 @@
 
 NFC Talk application is a simple demonstration of connection initiation by either tapping devices together or by searching for nearby devices, using the Windows Phone 8 Proximity API, the `Windows.Networking.Proximity.PeerFinder` and the related classes.
 
-![Screenshot 1](https://raw.github.com/nokia-developer/nfc-talk/master/doc/nfc_talk_ss_tap_small.png)&nbsp;
-![Screenshot 2](https://raw.github.com/nokia-developer/nfc-talk/master/doc/nfc_talk_ss_settings_small.png)&nbsp;
-![Screenshot 3](https://raw.github.com/nokia-developer/nfc-talk/master/doc/nfc_talk_ss_chat_small.png)
+![Screenshot 1](https://raw.github.com/Microsoft/nfc-talk/master/doc/nfc_talk_ss_tap_small.png)&nbsp;
+![Screenshot 2](https://raw.github.com/Microsoft/nfc-talk/master/doc/nfc_talk_ss_settings_small.png)&nbsp;
+![Screenshot 3](https://raw.github.com/Microsoft/nfc-talk/master/doc/nfc_talk_ss_chat_small.png)
 
 The application contains a settings page, a connect (main) page, searched peers page, and a chatting page. Two devices can be connected by tapping them together or by searching for nearby devices. After a connection has been set up, both devices move to the chatting page and messages can be sent between the devices. Notice that after the connection has been initiated, the devices can be taken away from each other also in the tab based scenario, so there is no need to hold the devices close to each other while chatting.
 
@@ -12,7 +12,7 @@ The application contains a settings page, a connect (main) page, searched peers 
 
 ## Architecture
 
-![Architecture](https://raw.github.com/nokia-developer/nfc-talk/master/doc/architecture.png)
+![Architecture](https://raw.github.com/Microsoft/nfc-talk/master/doc/architecture.png)
 
 ### User interface
 
